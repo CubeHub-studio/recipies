@@ -68,9 +68,26 @@
     let entries = [];
 
     const rawUrl = path => RAW + path.split("/").map(encodeURIComponent).join("/");
+    const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+    async function fetchWithRetry(url, options = {}, attempts = 3) {
+      let lastError;
+      for (let attempt = 0; attempt < attempts; attempt++) {
+        try {
+          const response = await fetch(url, {...options, cache:"no-store"});
+          if (response.ok) return response;
+          if (response.status === 404 || response.status === 403) {
+            throw new Error(`GitHub returned ${response.status} for ${url}`);
+          }
+          lastError = new Error(`GitHub returned ${response.status} for ${url}`);
+        } catch (error) {
+          lastError = error;
+        }
+        if (attempt < attempts - 1) await wait(350 * (attempt + 1));
+      }
+      throw lastError || new Error("Request failed.");
+    }
     async function getJson(url) {
-      const response = await fetch(url, {headers:{Accept:"application/vnd.github+json"}});
-      if (!response.ok) throw new Error(`GitHub returned ${response.status} for ${url}`);
+      const response = await fetchWithRetry(url, {headers:{Accept:"application/vnd.github+json"}});
       return response.json();
     }
     async function loadIndex() {
@@ -82,20 +99,31 @@
         const files = new Set(tree.tree.filter(item => item.type === "blob").map(item => item.path));
         const metadataPaths = [...files].filter(path => path.endsWith("/metadata.json") && path.includes("/"));
         const found = await Promise.all(metadataPaths.map(async path => {
+          const dir = path.slice(0,path.lastIndexOf("/"));
+          if (!files.has(dir + "/README.md")) return {error:path + " is missing README.md"};
           try {
-            const response = await fetch(rawUrl(path));
-            if (!response.ok) return null;
+            const response = await fetchWithRetry(rawUrl(path));
             const metadata = await response.json();
-            if (!metadata || typeof metadata.name !== "string" || !metadata.name.trim()) return null;
-            return {name:metadata.name.trim(), dir:path.slice(0,path.lastIndexOf("/")), metadata};
-          } catch { return null; }
+            if (!metadata || typeof metadata.name !== "string" || !metadata.name.trim()) {
+              return {error:path + " has no valid name field"};
+            }
+            return {entry:{name:metadata.name.trim(),dir,metadata}};
+          } catch (error) {
+            return {error:path + ": " + error.message};
+          }
         }));
-        entries = found.filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name));
+        entries = found.filter(item => item.entry).map(item => item.entry).sort((a,b)=>a.name.localeCompare(b.name));
+        const failed = found.filter(item => item.error);
         renderList();
-        status.textContent = entries.length ? `${entries.length} entr${entries.length === 1 ? "y" : "ies"} found` : "No folders with a valid metadata.json were found.";
+        if (failed.length) {
+          status.textContent = `${entries.length} recipes loaded; ${failed.length} could not be checked. Select Refresh to retry.`;
+          console.warn("Recipe index skipped entries:", failed.map(item=>item.error));
+        } else {
+          status.textContent = entries.length ? `${entries.length} entr${entries.length === 1 ? "y" : "ies"} found` : "No folders with a valid metadata.json and README.md were found.";
+        }
       } catch (error) {
         status.textContent = "Could not load the index: " + error.message;
-        grid.innerHTML = '<div class="empty">Check that the repository is public and the GitHub Pages site can access the GitHub API.</div>';
+        grid.innerHTML = '<div class="empty">Check that the repository is public and the GitHub Pages site can access the GitHub API, then select Refresh to try again.</div>';
       }
     }
     function renderList() {
@@ -142,7 +170,7 @@
       content.innerHTML = "<p>Loading Markdown…</p>";
       history.replaceState({dir:entry.dir},"", "#/" + entry.dir.split("/").map(encodeURIComponent).join("/"));
       try {
-        const response = await fetch(rawUrl(entry.dir + "/README.md"));
+        const response = await fetchWithRetry(rawUrl(entry.dir + "/README.md"));
         if (!response.ok) throw new Error("This folder does not contain a readable README.md.");
         const markdown = await response.text();
         const renderer = new marked.Renderer();
