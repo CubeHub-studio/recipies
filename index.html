@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <title>Recipes Index</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10131c;--panel:#191e2b;--panel2:#202738;--text:#edf1f8;--muted:#9aa6ba;--accent:#a78bfa;--line:#30394c}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#20253a 0,var(--bg) 55%);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+    .wrap{width:min(100% - 32px,980px);margin:0 auto;padding:52px 0 80px}
+    header{margin-bottom:28px}h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 10px;letter-spacing:-.04em}
+    .sub{color:var(--muted);margin:0}.toolbar{display:flex;gap:12px;margin:24px 0;flex-wrap:wrap}
+    input{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--text);font:inherit;outline:none}
+    input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #a78bfa22}
+    button,.back{border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:var(--text);padding:10px 15px;font:inherit;cursor:pointer;text-decoration:none}
+    button:hover,.back:hover,.recipe:hover{border-color:var(--accent)}
+    #status{color:var(--muted);font-size:.92rem;margin:12px 2px}
+    #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+    .recipe{display:block;text-align:left;width:100%;padding:19px;background:linear-gradient(145deg,var(--panel),#171c28);border:1px solid var(--line);border-radius:15px;color:var(--text);transition:border-color .15s,transform .15s}
+    .recipe:hover{transform:translateY(-2px)}.recipe strong{display:block;font-size:1.1rem;margin-bottom:5px}.recipe small{color:var(--muted);overflow-wrap:anywhere}
+    #reader{display:none;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,38px);margin-top:22px;overflow:hidden}
+    #reader .back{display:inline-block;margin-bottom:24px}#content{overflow-wrap:anywhere}
+    #content h1,#content h2,#content h3{line-height:1.25;margin-top:1.5em}#content h1{font-size:2.1rem}#content h2{font-size:1.6rem;border-bottom:1px solid var(--line);padding-bottom:.35em}
+    #content a{color:#c4b5fd}#content img{max-width:100%;height:auto;border-radius:12px}#content pre{overflow:auto;background:#0b0e15;border:1px solid var(--line);padding:16px;border-radius:12px}
+    #content code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}#content :not(pre)>code{background:#0b0e15;padding:.15em .4em;border-radius:5px}
+    #content blockquote{border-left:3px solid var(--accent);margin-left:0;padding-left:16px;color:var(--muted)}
+    #content table{display:block;overflow-x:auto;border-collapse:collapse}#content th,#content td{border:1px solid var(--line);padding:8px 11px}
+    #content hr{border:0;border-top:1px solid var(--line);margin:2em 0}#content input{width:auto}
+    .empty{grid-column:1/-1;padding:24px;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+    footer{margin-top:38px;color:var(--muted);font-size:.85rem} [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Recipes</h1>
+      <p class="sub">Browse entries from this repository. Select one to read its Markdown page.</p>
+    </header>
+    <section id="index">
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search recipes…" aria-label="Search recipes">
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+      <p id="status" role="status">Loading folders…</p>
+      <div id="grid"></div>
+    </section>
+    <article id="reader">
+      <a class="back" href="#" id="back">← All recipes</a>
+      <div id="content"></div>
+    </article>
+    <footer>Automatically indexed from folders containing a valid metadata.json with a non-empty "name" field.</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  <script>
+    const OWNER = "CubeHub-studio";
+    const REPO = "recipies";
+    const BRANCH = "main";
+    const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+    const RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
+    const grid = document.querySelector("#grid");
+    const status = document.querySelector("#status");
+    const search = document.querySelector("#search");
+    const indexView = document.querySelector("#index");
+    const reader = document.querySelector("#reader");
+    const content = document.querySelector("#content");
+    let entries = [];
+
+    const rawUrl = path => RAW + path.split("/").map(encodeURIComponent).join("/");
+    async function getJson(url) {
+      const response = await fetch(url, {headers:{Accept:"application/vnd.github+json"}});
+      if (!response.ok) throw new Error(`GitHub returned ${response.status} for ${url}`);
+      return response.json();
+    }
+    async function loadIndex() {
+      status.textContent = "Scanning repository folders…";
+      grid.replaceChildren();
+      try {
+        const tree = await getJson(`${API}/git/trees/${BRANCH}?recursive=1`);
+        if (tree.truncated) throw new Error("The repository is too large for a complete folder scan.");
+        const files = new Set(tree.tree.filter(item => item.type === "blob").map(item => item.path));
+        const metadataPaths = [...files].filter(path => path.endsWith("/metadata.json") && path.includes("/"));
+        const found = await Promise.all(metadataPaths.map(async path => {
+          try {
+            const response = await fetch(rawUrl(path));
+            if (!response.ok) return null;
+            const metadata = await response.json();
+            if (!metadata || typeof metadata.name !== "string" || !metadata.name.trim()) return null;
+            return {name:metadata.name.trim(), dir:path.slice(0,path.lastIndexOf("/")), metadata};
+          } catch { return null; }
+        }));
+        entries = found.filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name));
+        renderList();
+        status.textContent = entries.length ? `${entries.length} entr${entries.length === 1 ? "y" : "ies"} found` : "No folders with a valid metadata.json were found.";
+      } catch (error) {
+        status.textContent = "Could not load the index: " + error.message;
+        grid.innerHTML = '<div class="empty">Check that the repository is public and the GitHub Pages site can access the GitHub API.</div>';
+      }
+    }
+    function renderList() {
+      const query = search.value.trim().toLowerCase();
+      const matches = entries.filter(entry => entry.name.toLowerCase().includes(query) || entry.dir.toLowerCase().includes(query));
+      grid.replaceChildren();
+      if (!matches.length) {
+        grid.innerHTML = '<div class="empty">No matching entries.</div>';
+        return;
+      }
+      for (const entry of matches) {
+        const button = document.createElement("button");
+        button.className = "recipe";
+        button.type = "button";
+        const title = document.createElement("strong");
+        title.textContent = entry.name;
+        const path = document.createElement("small");
+        path.textContent = entry.dir;
+        button.append(title,path);
+        button.addEventListener("click",()=>openEntry(entry));
+        grid.append(button);
+      }
+    }
+    function resolveMarkdownUrl(href, dir, isImage) {
+      if (!href || /^(https?:|mailto:|data:|#|\/\/)/i.test(href)) return href;
+      const clean = href.split("#")[0].split("?")[0];
+      const suffix = href.slice(clean.length);
+      const base = dir ? dir + "/" : "";
+      const parts = (base + clean).split("/");
+      const normalized = [];
+      for (const part of parts) {
+        if (!part || part === ".") continue;
+        if (part === "..") normalized.pop(); else normalized.push(part);
+      }
+      const resolved = normalized.join("/");
+      if (isImage) return rawUrl(resolved) + suffix;
+      if (/\.md$/i.test(clean)) return `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${resolved}${suffix}`;
+      return `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${resolved}${suffix}`;
+    }
+    async function openEntry(entry) {
+      status.textContent = "Loading " + entry.name + "…";
+      indexView.hidden = true;
+      reader.style.display = "block";
+      content.innerHTML = "<p>Loading Markdown…</p>";
+      history.replaceState({dir:entry.dir},"", "#/" + entry.dir.split("/").map(encodeURIComponent).join("/"));
+      try {
+        const response = await fetch(rawUrl(entry.dir + "/README.md"));
+        if (!response.ok) throw new Error("This folder does not contain a readable README.md.");
+        const markdown = await response.text();
+        const renderer = new marked.Renderer();
+        renderer.image = (token) => {
+          const href = resolveMarkdownUrl(token.href, entry.dir, true);
+          return `<img src="${String(href).replace(/&/g,"&amp;").replace(/"/g,"&quot;")}" alt="${String(token.text||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;")}" loading="lazy">`;
+        };
+        renderer.link = (token) => {
+          const href = resolveMarkdownUrl(token.href, entry.dir, false);
+          return `<a href="${String(href||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;")}" target="_blank" rel="noopener noreferrer">${token.text}</a>`;
+        };
+        marked.setOptions({gfm:true,breaks:false,renderer});
+        content.innerHTML = DOMPurify.sanitize(marked.parse(markdown));
+        status.textContent = "";
+      } catch (error) {
+        content.textContent = error.message;
+      }
+      window.scrollTo({top:0,behavior:"smooth"});
+    }
+    function goBack() {
+      reader.style.display = "none";
+      indexView.hidden = false;
+      history.replaceState({},"",location.pathname);
+      window.scrollTo({top:0,behavior:"smooth"});
+    }
+    document.querySelector("#back").addEventListener("click",event=>{event.preventDefault();goBack();});
+    document.querySelector("#refresh").addEventListener("click",loadIndex);
+    search.addEventListener("input",renderList);
+    window.addEventListener("popstate",goBack);
+    loadIndex();
+  </script>
+</body>
+</html>
