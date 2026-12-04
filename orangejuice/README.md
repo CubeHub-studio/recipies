@@ -1,3 +1,5 @@
+# Safety Disclaimer
+This was made PURELY as a joke, do not drink or try this at home.
 # 🧪 Questionable Orange Juice™
 
 Difficulty: Internationally Prohibited
