@@ -21,15 +21,15 @@ blueberry-pancakes/
 
 ### 1. Create `metadata.json`
 
-The file must contain valid JSON and a non-empty string property named `name`.
+The file must contain valid JSON and two required string properties: `name` and `category`. Both must be non-empty. `category` must be one of the supported values below.
 
 ```json
 {
-  "name": "Blueberry Pancakes"
+  "name": "Blueberry Pancakes",\n  "category": "breakfast"
 }
 ```
 
-The index currently uses the `name` property as the recipe's displayed title. Other metadata properties are not currently used by the index.
+The index uses `name` as the displayed title and `category` for category labels and filtering. Recipes with missing or unsupported categories are skipped.\n\nSupported lowercase categories: `breakfast`, `main`, `pasta`, `soup`, `salad`, `side`, `snack`, `dessert`, and `drink`.
 
 ### 2. Create `README.md`
 
@@ -109,9 +109,9 @@ The root `index.html` is the website application. In broad terms, it:
 
 1. Requests the recursive file tree for the `main` branch from the GitHub API.
 2. Finds folders containing a `metadata.json` file.
-3. Reads each metadata file and keeps entries with a non-empty `name`.
+3. Reads each metadata file and requires a non-empty `name` and supported `category`.
 4. Sorts recipe names alphabetically and displays them as cards.
-5. Provides a search box that filters by recipe name or folder path.
+5. Provides search and category filtering.
 6. Fetches the selected folder's `README.md` and renders its Markdown.
 7. Provides a refresh button to scan the repository again.
 
@@ -133,8 +133,8 @@ For official details, see [Configuring a publishing source](https://docs.github.
 
 ## Troubleshooting
 
-- **A recipe is missing:** Check that its folder contains both `metadata.json` and `README.md`.
-- **A recipe card has the wrong title:** Check that `metadata.json` is valid JSON and that `name` is a non-empty string.
+- **A recipe is missing:** Check that its folder contains both files and that metadata has a valid `name` and supported `category`.
+- **A recipe card has the wrong title:** Check that `metadata.json` is valid JSON, `name` is non-empty, and `category` is a supported lowercase value.
 - **A recipe opens with an error:** Confirm that the file is named exactly `README.md` (capitalization matters) and is committed to `main`.
 - **An image is broken:** Check the filename, capitalization, and relative path in the Markdown image link.
 - **The index will not load:** Check the repository's public visibility, your internet connection, and GitHub API availability or rate limits.
