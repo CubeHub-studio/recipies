@@ -4,6 +4,9 @@ Crisp roasted potato cubes tossed with garlic, Parmesan, and parsley. Drying the
 
 **Total time:** 45 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 35 min
+
 ## Ingredients
 - 700 g baby potatoes or Yukon Gold potatoes
 - 1 1/2 tbsp olive oil
@@ -14,7 +17,8 @@ Crisp roasted potato cubes tossed with garlic, Parmesan, and parsley. Drying the
 - 1 tbsp chopped parsley
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large baking sheet, parchment paper, large mixing bowl, knife, cutting board, clean kitchen towel, measuring spoons, and spatula.
+
 
 ## Instructions
 1. Heat oven to 220°C (425°F). Line a large baking sheet with parchment paper.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - If the tray is crowded, use two trays so the potatoes roast rather than steam.
 - Finely grated Parmesan sticks more easily than large shavings.
 - For extra crispness, preheat the empty baking sheet for a few minutes before adding the potatoes.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftovers in a sealed container for up to 3 days. Reheat on a baking sheet at 200°C (400°F) for 8–12 minutes, or in an air fryer, until hot and crisp again.
+
+## Easy variations
+Use dried rosemary or Italian seasoning instead of parsley. Add a pinch of smoked paprika with the garlic powder.
 
 ## Safety
 The tray and potatoes will be very hot. Use oven mitts and let the potatoes cool slightly before serving.

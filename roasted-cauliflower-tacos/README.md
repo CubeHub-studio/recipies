@@ -4,6 +4,9 @@ Tacos filled with smoky roasted cauliflower and topped with a quick lime slaw. C
 
 **Total time:** 35 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 25 min
+
 ## Ingredients
 - 1 medium cauliflower, cut into small florets
 - 1 tbsp olive oil
@@ -18,7 +21,8 @@ Tacos filled with smoky roasted cauliflower and topped with a quick lime slaw. C
 - Sliced avocado (optional)
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large baking sheet, parchment paper, mixing bowls, knife, cutting board, measuring spoons, small skillet for warming tortillas, and spatula.
+
 
 ## Instructions
 1. Heat oven to 220°C (425°F). Line a baking sheet with parchment paper.
@@ -32,6 +36,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Small florets develop more browned edges than large pieces.
 - For a dairy-free slaw, use a plain unsweetened dairy-free yogurt.
 - Add black beans for a more filling taco.
+
+## Make-ahead, storage, and leftovers
+Store roasted cauliflower and slaw separately in sealed containers in the refrigerator for up to 2 days. Reheat cauliflower in the oven until hot; assemble tacos just before eating.
+
+## Easy variations
+Add drained black beans or corn to the filling. Replace the yogurt with a plain unsweetened dairy-free yogurt for a dairy-free slaw.
 
 ## Safety
 Use oven mitts for the hot tray and let cauliflower cool briefly before assembling the tacos.

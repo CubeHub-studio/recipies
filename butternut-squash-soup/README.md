@@ -4,6 +4,9 @@ A smooth, gently sweet soup made with roasted butternut squash, onion, and broth
 
 **Total time:** 50 minutes
 
+**Prep time:** 15 min  
+**Cook time:** 35 min
+
 ## Ingredients
 - 1 medium butternut squash (about 1 kg), peeled, seeded, and cubed
 - 1 tbsp olive oil
@@ -16,7 +19,8 @@ A smooth, gently sweet soup made with roasted butternut squash, onion, and broth
 - Salt and black pepper
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Vegetable peeler, sturdy chef's knife, cutting board, baking sheet, large soup pot, wooden spoon, measuring cups and spoons, and immersion blender or heat-safe countertop blender.
+
 
 ## Instructions
 1. Heat oven to 210°C (410°F). Line a baking sheet with parchment paper.
@@ -30,6 +34,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - A tart apple roasted with the squash adds a subtle fruity note.
 - For a dairy-free soup, omit the cream or use an unsweetened plant-based alternative.
 - Serve with toast or a grilled cheese sandwich.
+
+## Make-ahead, storage, and leftovers
+Cool promptly and refrigerate in a sealed container for up to 3 days. Reheat gently on the stove, stirring occasionally, until steaming hot. Freeze without cream for up to 2 months; add cream after thawing.
+
+## Easy variations
+Add one peeled, cored apple to the roasting tray for a slightly fruity soup. Use coconut milk instead of cream for a dairy-free finish.
 
 ## Safety
 Hot soup can splatter during blending. Let it cool slightly and blend in small batches using the blender's hot-liquid guidance.

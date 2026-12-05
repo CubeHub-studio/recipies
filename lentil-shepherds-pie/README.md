@@ -4,6 +4,9 @@ A hearty vegetarian casserole with a savoury lentil and vegetable base under cre
 
 **Total time:** 1 hour
 
+**Prep time:** 15 min  
+**Cook time:** 45 min
+
 ## Ingredients
 - 700 g potatoes, peeled and cubed
 - 2 tbsp butter
@@ -21,7 +24,8 @@ A hearty vegetarian casserole with a savoury lentil and vegetable base under cre
 - Salt and black pepper
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large saucepan for potatoes, colander, potato masher, large skillet, wooden spoon, 2-litre baking dish, knife, cutting board, and measuring cups and spoons.
+
 
 ## Instructions
 1. Heat oven to 200°C (400°F). Put potatoes in a saucepan, cover with water, and bring to a boil. Simmer 15–18 minutes until fork-tender.
@@ -36,6 +40,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Use cooked lentils that are tender but not falling apart.
 - If the filling is watery, simmer it uncovered for a few extra minutes before assembling.
 - A little grated cheddar on top is optional.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftovers within 2 hours in a sealed container for up to 3 days. Reheat in a covered oven-safe dish at 180°C (350°F) until hot throughout, or microwave in portions. Freeze portions for up to 2 months.
+
+## Easy variations
+Use canned lentils, drained and rinsed, to save time. Replace peas with corn or chopped green beans, or add grated cheddar over the mashed potato before baking.
 
 ## Safety
 The casserole will be very hot and may bubble at the edges. Use oven mitts and let it rest before serving.

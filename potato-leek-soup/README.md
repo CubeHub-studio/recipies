@@ -4,6 +4,9 @@ A mild, creamy soup with tender potatoes and leeks. Rinse sliced leeks carefully
 
 **Total time:** 40 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 30 min
+
 ## Ingredients
 - 2 large leeks, white and light-green parts only
 - 1 tbsp butter or olive oil
@@ -15,7 +18,8 @@ A mild, creamy soup with tender potatoes and leeks. Rinse sliced leeks carefully
 - Chopped chives (optional)
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large bowl for washing leeks, colander, large soup pot with lid, knife, cutting board, peeler, measuring cups and spoons, and potato masher or immersion blender.
+
 
 ## Instructions
 1. Slice the leeks lengthwise, then cut into thin half-moons. Place in a bowl of cold water, separate the layers, and lift the leeks out so grit stays at the bottom. Drain well.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Use a starchy potato for a thicker soup.
 - If the soup becomes too thick, stir in extra broth or milk a little at a time.
 - For a lighter version, use milk instead of cream.
+
+## Make-ahead, storage, and leftovers
+Refrigerate in a sealed container for up to 3 days. Reheat gently over medium-low heat, stirring often and adding broth if it has thickened. Freeze before adding cream for up to 2 months.
+
+## Easy variations
+Add a diced carrot with the potatoes, or stir in chopped spinach at the end. Use vegetable broth to keep the soup vegetarian.
 
 ## Safety
 Use caution with the blender and hot pot. Let soup cool slightly before blending and avoid filling a blender jar more than halfway with hot liquid.

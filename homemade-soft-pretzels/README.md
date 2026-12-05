@@ -4,6 +4,9 @@ Chewy, golden pretzels made with a simple yeast dough. The dough rests once to r
 
 **Total time:** 1 hour 30 minutes
 
+**Prep time:** 25 min active, plus 45 min rising  
+**Cook time:** 15 min baking, plus brief baking-soda bath
+
 ## Ingredients
 - 1 1/2 cups warm water (about 40–43°C / 105–110°F)
 - 2 1/4 tsp active dry yeast (1 packet)
@@ -15,7 +18,8 @@ Chewy, golden pretzels made with a simple yeast dough. The dough rests once to r
 - Coarse salt for topping
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large mixing bowl, measuring cups and spoons, kitchen scale (optional), clean kitchen towel, large pot, slotted spoon, two baking sheets, parchment paper, pastry brush (optional), and oven mitts.
+
 
 ## Instructions
 1. Stir warm water, yeast, and sugar in a large bowl. Let stand for 5–10 minutes until foamy. If it does not foam, the yeast may be inactive; start again with fresh yeast.
@@ -30,6 +34,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - If the dough springs back while rolling, let it rest for 5 minutes and try again.
 - Keep the pretzels evenly sized so they bake at the same rate.
 - For a sweeter finish, skip the coarse salt and brush baked pretzels with melted butter, then sprinkle with cinnamon sugar.
+
+## Make-ahead, storage, and leftovers
+Store cooled pretzels in an airtight container at room temperature for up to 2 days. Rewarm in a 175°C (350°F) oven for 5–7 minutes. Freeze baked pretzels for up to 2 months and thaw before reheating.
+
+## Easy variations
+For a sweet version, omit the coarse salt and brush warm baked pretzels with melted butter before adding cinnamon sugar. Add sesame or poppy seeds instead of coarse salt.
 
 ## Safety
 The baking-soda bath is hot and may foam. Add baking soda slowly with the heat low, keep your face away from the pot, and ask an adult to help with this step. Use oven mitts for the trays.

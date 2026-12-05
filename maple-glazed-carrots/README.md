@@ -4,6 +4,9 @@ Tender carrots finished with a light maple-butter glaze. Cutting the carrots int
 
 **Total time:** 30 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 20 min
+
 ## Ingredients
 - 500 g carrots, peeled
 - 1 tbsp butter
@@ -14,7 +17,8 @@ Tender carrots finished with a light maple-butter glaze. Cutting the carrots int
 - 1 tsp chopped fresh parsley (optional)
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Vegetable peeler, knife, cutting board, wide skillet with lid, wooden spoon, measuring spoons, and serving dish.
+
 
 ## Instructions
 1. Slice carrots into coins about 1 cm thick, or cut larger carrots into evenly sized sticks.
@@ -28,6 +32,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - If the glaze thickens too quickly, add a tablespoon of water and stir.
 - Use real maple syrup for a clear maple flavour; reduce the amount if you prefer a less sweet side.
 - Do not walk away during the glazing step because the syrup can darken quickly.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftovers in a sealed container for up to 3 days. Reheat in a skillet over medium-low heat with a teaspoon of water until hot.
+
+## Easy variations
+Replace maple syrup with honey, or add a pinch of ground ginger or cinnamon. Cut thick carrots lengthwise before slicing so all pieces cook evenly.
 
 ## Safety
 The glaze becomes very hot. Keep the heat moderate and use a spoon rather than tasting directly from the pan.

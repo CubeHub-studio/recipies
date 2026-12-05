@@ -4,6 +4,9 @@ A fresh side salad with sweet corn, creamy avocado, tomato, and lime. It is best
 
 **Total time:** 15 minutes
 
+**Prep time:** 15 min  
+**Cook time:** 0 min if corn is already cooked
+
 ## Ingredients
 - 2 cups cooked corn kernels, cooled
 - 1 ripe avocado, diced
@@ -15,7 +18,8 @@ A fresh side salad with sweet corn, creamy avocado, tomato, and lime. It is best
 - Salt and black pepper
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large mixing bowl, small bowl, whisk or fork, knife, cutting board, can opener if using canned corn, and measuring spoons.
+
 
 ## Instructions
 1. If using frozen corn, cook it according to the package directions and cool completely. Drain well.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Use firm-ripe avocado so the pieces hold their shape.
 - Add a drained can of black beans to turn the salad into a more substantial side.
 - If preparing ahead, mix everything except the avocado and add it just before serving.
+
+## Make-ahead, storage, and leftovers
+This salad is best freshly made. Refrigerate leftovers promptly in a sealed container and eat within 1 day; the avocado may darken and soften. For make-ahead prep, store the corn and vegetables separately and add avocado and dressing just before serving.
+
+## Easy variations
+Add rinsed black beans or diced cucumber. Use lemon juice instead of lime, or replace cilantro with parsley.
 
 ## Safety
 Use a stable cutting board and keep fingers clear when cutting the avocado. Refrigerate leftovers promptly.

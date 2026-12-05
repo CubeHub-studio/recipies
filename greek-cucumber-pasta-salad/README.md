@@ -4,6 +4,9 @@ A chilled pasta salad with cucumber, tomato, olives, feta, and a lemon-oregano d
 
 **Total time:** 25 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 15 min plus chilling
+
 ## Ingredients
 - 250 g short pasta such as rotini
 - 1 cucumber, diced
@@ -16,7 +19,8 @@ A chilled pasta salad with cucumber, tomato, olives, feta, and a lemon-oregano d
 - Black pepper
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large pot, colander, large mixing bowl, small bowl or jar for dressing, knife, cutting board, measuring cups and spoons, and salad servers.
+
 
 ## Instructions
 1. Cook pasta in salted boiling water according to the package directions until just tender.
@@ -30,6 +34,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - If making ahead, keep a little dressing aside and add it just before serving because pasta absorbs dressing as it sits.
 - Cut vegetables into bite-size pieces similar to the pasta.
 - Store leftovers covered in the refrigerator and use within 3 days.
+
+## Make-ahead, storage, and leftovers
+Keep covered and refrigerated; use within 3 days. If making ahead, reserve a little dressing and stir it in just before serving. Do not leave the salad at room temperature for more than 2 hours.
+
+## Easy variations
+Use chickpeas instead of olives, or add chopped red onion. If the salad seems dry after chilling, add a teaspoon of olive oil and a squeeze of lemon.
 
 ## Safety
 Keep the salad refrigerated; do not leave it at room temperature for more than 2 hours.

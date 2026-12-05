@@ -4,6 +4,9 @@ A simple tomato soup with onion, garlic, broth, and a little cream. It pairs wel
 
 **Total time:** 30 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 20 min
+
 ## Ingredients
 - 1 tbsp olive oil
 - 1 small onion, diced
@@ -17,7 +20,8 @@ A simple tomato soup with onion, garlic, broth, and a little cream. It pairs wel
 - Salt and black pepper
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large soup pot, wooden spoon, knife, cutting board, can opener, measuring cups and spoons, and immersion blender or heat-safe countertop blender.
+
 
 ## Instructions
 1. Heat olive oil in a large pot over medium heat. Add onion and cook for 4–5 minutes until soft.
@@ -31,6 +35,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - A small pinch of sugar can soften the sharpness of canned tomatoes; add it only if needed.
 - Add a few chopped fresh basil leaves at the end if available.
 - If the soup is too thick, add broth a little at a time.
+
+## Make-ahead, storage, and leftovers
+Refrigerate in a sealed container for up to 3 days. Reheat gently until steaming hot, stirring often. For freezing, leave out the cream and stir it in after thawing and reheating.
+
+## Easy variations
+Add a pinch of smoked paprika or dried oregano. For a dairy-free version, omit the cream or use an unsweetened plant-based alternative.
 
 ## Safety
 The soup may splatter as it simmers. Keep the heat low and use care when blending hot liquids.

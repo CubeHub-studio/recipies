@@ -4,6 +4,9 @@ A simple frozen dessert made by blending strawberries with yogurt and a little h
 
 **Total time:** 10 minutes plus freezing
 
+**Prep time:** 10 min active, plus freezing  
+**Cook time:** 0 min; allow several hours to freeze fruit
+
 ## Ingredients
 - 3 cups strawberries, hulled and frozen
 - 1 cup plain Greek yogurt
@@ -12,7 +15,8 @@ A simple frozen dessert made by blending strawberries with yogurt and a little h
 - 1/2 tsp vanilla extract
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Food processor or freezer-safe blender, spatula, measuring cups and spoons, knife, cutting board, and freezer-safe container.
+
 
 ## Instructions
 1. Wash strawberries, remove the green tops, and freeze them in a single layer until solid. If using already frozen berries, check that they are unsweetened.
@@ -26,6 +30,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Use ripe strawberries for the best flavour.
 - You can replace some strawberries with frozen blueberries or raspberries.
 - For best texture, eat within a few days; homemade frozen yogurt can become icy after longer storage.
+
+## Make-ahead, storage, and leftovers
+For a soft-serve texture, serve immediately. Store leftovers in a sealed freezer-safe container for up to 1 week; let stand at room temperature for 5–10 minutes before scooping. Texture becomes firmer and icier over time.
+
+## Easy variations
+Use frozen mango or a mixture of berries. Adjust the honey to the sweetness of the fruit, or use maple syrup instead.
 
 ## Safety
 Do not put frozen fruit into a blender unless the appliance is designed to handle it. Follow the manufacturer's instructions and stop if the motor strains.
