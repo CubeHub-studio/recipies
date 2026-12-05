@@ -30,7 +30,7 @@ The file must contain valid JSON and two required string properties: `name` and 
 }
 ```
 
-The index uses `name` as the displayed title and `category` for category labels and filtering. Recipes with missing or unsupported categories are skipped.
+The index uses `name` as the displayed title and `category` for category labels and filtering. Each recipe also receives a namespaced ID in the format `category:folder-id`, such as `salad:apple-coleslaw`. The folder name remains `apple-coleslaw`; the category prefix is used in recipe IDs and shared links. Recipes with missing or unsupported categories are skipped.
 
 Supported lowercase categories: `breakfast`, `main`, `pasta`, `soup`, `salad`, `side`, `snack`, `dessert`, and `drink`.
 
@@ -114,7 +114,7 @@ The root `index.html` is the website application. In broad terms, it:
 2. Finds folders containing a `metadata.json` file.
 3. Reads each metadata file and requires a non-empty `name` and supported `category`.
 4. Sorts recipe names alphabetically and displays them as cards.
-5. Provides search and category filtering.
+5. Provides search and category filtering.\n6. Builds each recipe ID as `category:folder-id` (for example, `salad:apple-coleslaw`) and uses that ID in shareable recipe URLs.
 6. Fetches the selected folder's `README.md` and renders its Markdown.
 7. Provides a refresh button to scan the repository again.
 

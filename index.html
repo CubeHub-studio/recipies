@@ -115,7 +115,7 @@
               return {error:path + " has no valid name field"};
             }
             if (typeof metadata.category !== "string" || !VALID_CATEGORIES.has(metadata.category)) return {error:path + " has no valid category field"};
-            return {entry:{name:metadata.name.trim(),category:metadata.category,dir,metadata}};
+            return {entry:{id:metadata.category + ":" + dir,name:metadata.name.trim(),category:metadata.category,dir,metadata}};
           } catch (error) {
             return {error:path + ": " + error.message};
           }
@@ -191,7 +191,7 @@
       const url = new URL(window.location.href);
       url.search = "";
       url.hash = "";
-      url.searchParams.set("recipe", entry.dir);
+      url.searchParams.set("recipe", entry.id);
       return url.toString();
     }
     async function shareRecipe(entry) {
