@@ -4,6 +4,9 @@ Noodles and broccoli tossed in a savoury sesame-soy sauce. The sauce is mixed be
 
 **Total time:** 25 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 15 min
+
 ## Ingredients
 - 250 g noodles (wheat, rice, or ramen-style)
 - 3 cups broccoli florets
@@ -17,7 +20,8 @@ Noodles and broccoli tossed in a savoury sesame-soy sauce. The sauce is mixed be
 - 1 tsp neutral cooking oil
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large pot, colander, large skillet or wok, small bowl, whisk or fork, knife, cutting board, tongs, and measuring spoons.
+
 
 ## Instructions
 1. Whisk soy sauce, sesame oil, honey, vinegar, garlic, and ginger in a small bowl. Set aside.
@@ -31,6 +35,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Keep broccoli slightly crisp so it holds its shape in the noodles.
 - Taste the sauce before adding it; add more vinegar for brightness or a little more honey for sweetness.
 - Use tongs to toss long noodles without breaking them.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftovers in a sealed container for up to 2 days. Reheat in a skillet with a tablespoon of water, tossing until hot. Noodles soften as they sit, so this dish is best freshly made.
+
+## Easy variations
+Add sliced mushrooms, snap peas, or cooked tofu. Use tamari instead of soy sauce for a gluten-free option, and check that the noodles are also gluten-free.
 
 ## Safety
 Steam from the pot can burn. Lift the lid away from your face and drain carefully.

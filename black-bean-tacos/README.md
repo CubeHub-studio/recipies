@@ -4,6 +4,9 @@ A quick meat-free taco filling with black beans, corn, and warm spices. Add crun
 
 **Total time:** 25 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 15 min
+
 ## Ingredients
 - 1 tbsp olive oil
 - 1/2 small onion, diced
@@ -20,7 +23,8 @@ A quick meat-free taco filling with black beans, corn, and warm spices. Add crun
 - Lime wedges
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Skillet, small saucepan or microwave-safe dish for warming tortillas, knife, cutting board, can opener, colander, wooden spoon, and measuring spoons.
+
 
 ## Instructions
 1. Warm olive oil in a skillet over medium heat. Add onion and cook for 3–4 minutes until softened.
@@ -34,6 +38,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - If the filling looks dry, stir in another tablespoon of water.
 - For extra texture, leave most of the beans whole rather than mashing them all.
 - Set toppings out separately so each person can build their own tacos.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftover bean filling in a sealed container for up to 3 days. Reheat in a skillet with a splash of water until steaming hot. Store lettuce and tomato separately.
+
+## Easy variations
+Use pinto beans instead of black beans, or add diced zucchini with the onion. For extra heat, serve with salsa or a little hot sauce.
 
 ## Safety
 Drain canned beans carefully and warm the filling until steaming hot. Watch for hot skillet surfaces.

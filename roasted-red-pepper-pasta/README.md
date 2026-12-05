@@ -4,6 +4,9 @@ A smooth, savoury pasta sauce made from jarred roasted red peppers, tomato, and 
 
 **Total time:** 30 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 20 min
+
 ## Ingredients
 - 300 g pasta
 - 1 tbsp olive oil
@@ -18,7 +21,8 @@ A smooth, savoury pasta sauce made from jarred roasted red peppers, tomato, and 
 - Grated Parmesan, to serve (optional)
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large pot, colander, saucepan, knife, cutting board, measuring cups and spoons, wooden spoon, blender or immersion blender, and tongs.
+
 
 ## Instructions
 1. Bring a large pot of salted water to a boil. Cook pasta according to the package directions until just tender. Reserve 1/2 cup pasta water, then drain.
@@ -33,6 +37,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Taste the roasted peppers before seasoning; some jars are already salty.
 - For a thicker sauce, simmer it for a few extra minutes before adding the pasta.
 - A splash of pasta water helps the sauce cling to the noodles.
+
+## Make-ahead, storage, and leftovers
+Refrigerate sauce and pasta in a sealed container for up to 3 days. Reheat gently in a saucepan with a splash of water or broth; stir until steaming hot. Freeze sauce without pasta for up to 2 months.
+
+## Easy variations
+Use smoked paprika for a smokier sauce, or replace cream with an unsweetened plant-based cooking cream. Add spinach with the pasta if desired.
 
 ## Safety
 Blended liquids can splatter when hot. Let the sauce cool slightly before blending and follow your blender's hot-liquid instructions.

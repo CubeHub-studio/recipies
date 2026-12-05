@@ -4,6 +4,9 @@ A flexible fried-rice-style dish made with quinoa, mixed vegetables, and a simpl
 
 **Total time:** 25 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 15 min
+
 ## Ingredients
 - 2 cups cooked, chilled quinoa
 - 1 tbsp neutral cooking oil
@@ -17,7 +20,8 @@ A flexible fried-rice-style dish made with quinoa, mixed vegetables, and a simpl
 - 1 egg, lightly beaten (optional)
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large skillet or wok, wooden spoon or spatula, knife, cutting board, small bowl, and measuring spoons.
+
 
 ## Instructions
 1. If cooking quinoa from scratch, follow the package directions, spread it on a tray, and let it cool. Break up any clumps with a fork.
@@ -31,6 +35,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Use cold quinoa so it stays fluffy instead of becoming mushy.
 - Add leftover cooked vegetables near the end so they do not overcook.
 - For a gluten-free version, use certified gluten-free tamari instead of regular soy sauce.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftovers promptly in a shallow sealed container and use within 2–3 days. Reheat until steaming hot, stirring partway through. Do not leave cooked quinoa at room temperature for extended periods.
+
+## Easy variations
+Use diced bell pepper or finely chopped broccoli in place of some frozen vegetables. Omit the egg for a vegan version and use tamari if gluten-free soy seasoning is needed.
 
 ## Safety
 If using leftover quinoa, refrigerate it promptly after cooking and reheat until steaming hot.

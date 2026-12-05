@@ -4,6 +4,9 @@ Roasted sweet potato cubes, black beans, and rice are finished with a tangy lime
 
 **Total time:** 40 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 30 min
+
 ## Ingredients
 - 2 medium sweet potatoes, peeled and cut into 2 cm cubes
 - 1 tbsp olive oil
@@ -18,7 +21,8 @@ Roasted sweet potato cubes, black beans, and rice are finished with a tangy lime
 - Salt and black pepper
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large baking sheet, parchment paper, saucepan with lid for rice, small saucepan for beans, mixing bowl, knife, cutting board, whisk, and measuring cups and spoons.
+
 
 ## Instructions
 1. Heat oven to 220°C (425°F). Line a baking sheet with parchment paper.
@@ -32,6 +36,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Cut the sweet potato cubes evenly so they roast at the same speed.
 - Do not crowd the baking sheet; use two trays if needed.
 - Add chopped tomato, corn, or shredded cabbage for extra crunch.
+
+## Make-ahead, storage, and leftovers
+Refrigerate rice, sweet potatoes, beans, and dressing in separate sealed containers within 2 hours. Use within 3 days. Reheat the rice, beans, and sweet potato until steaming hot; add avocado and dressing after reheating.
+
+## Easy variations
+Replace rice with quinoa, or use roasted regular potatoes instead of sweet potatoes. Add corn or shredded cabbage for extra texture.
 
 ## Safety
 Use oven mitts when handling the hot tray. Let roasted vegetables cool slightly before assembling bowls.

@@ -4,6 +4,9 @@ Oven-baked chicken coated in a sweet and tangy honey-mustard sauce. The sauce is
 
 **Total time:** 35 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 25 min
+
 ## Ingredients
 - 4 boneless, skinless chicken thighs (about 600 g)
 - 2 tbsp Dijon mustard
@@ -15,7 +18,8 @@ Oven-baked chicken coated in a sweet and tangy honey-mustard sauce. The sauce is
 - Pinch of salt
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Small mixing bowl, whisk or fork, measuring spoons, baking dish, pastry brush or spoon, cutting board, and food thermometer.
+
 
 ## Instructions
 1. Heat oven to 200°C (400°F). Lightly oil a baking dish.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Chicken thighs stay moist, but chicken breasts can also be used; check them carefully because they may cook faster.
 - Serve with rice, roasted potatoes, or steamed green beans.
 - Do not reuse sauce that has touched raw chicken unless it is cooked thoroughly.
+
+## Make-ahead, storage, and leftovers
+Refrigerate cooked chicken within 2 hours in a sealed container and use within 2–3 days. Reheat until steaming hot, adding a spoonful of water to keep the sauce from becoming too thick.
+
+## Easy variations
+Use boneless chicken breast or thighs; thickness changes the cooking time, so rely on the 74°C (165°F) internal temperature rather than the clock. Add a little lemon juice to the sauce for extra tang.
 
 ## Safety
 Keep raw chicken separate from other foods and wash hands and surfaces after handling. Chicken must reach 74°C (165°F).

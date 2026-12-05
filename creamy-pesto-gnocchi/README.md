@@ -4,6 +4,9 @@ Pillowy potato gnocchi tossed in a quick creamy pesto sauce. This recipe uses st
 
 **Total time:** 20 minutes
 
+**Prep time:** 5 min  
+**Cook time:** 15 min
+
 ## Ingredients
 - 500 g shelf-stable or refrigerated potato gnocchi
 - 1 tsp olive oil
@@ -15,7 +18,8 @@ Pillowy potato gnocchi tossed in a quick creamy pesto sauce. This recipe uses st
 - Black pepper, to taste
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Medium pot, colander, wide skillet, wooden spoon or silicone spatula, measuring cups and spoons, and knife and cutting board.
+
 
 ## Instructions
 1. Bring a pot of water to a gentle boil. Cook the gnocchi according to the package directions; they are usually ready when they float. Drain, reserving a little cooking water.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Pesto varies in saltiness, so taste before adding salt.
 - Add cooking water gradually; too much can make the sauce thin.
 - Avoid boiling the pesto sauce hard, which can dull its fresh flavour.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftovers in a sealed container for up to 2 days. Reheat gently in a skillet with a splash of milk or water, stirring until hot; the sauce thickens as it cools.
+
+## Easy variations
+Add halved cherry tomatoes or cooked peas. For a dairy-free version, use dairy-free pesto and an unsweetened plant-based cream; omit Parmesan or use a suitable alternative.
 
 ## Safety
 Drain the hot gnocchi carefully and keep the pot handle turned away from the edge of the stove.

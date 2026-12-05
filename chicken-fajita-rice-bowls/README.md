@@ -4,6 +4,9 @@ Rice bowls topped with spiced chicken, sautéed peppers, and a cool lime-yogurt 
 
 **Total time:** 35 minutes
 
+**Prep time:** 15 min  
+**Cook time:** 20 min
+
 ## Ingredients
 - 1 cup uncooked long-grain rice
 - 450 g boneless chicken breast, sliced into strips
@@ -20,7 +23,8 @@ Rice bowls topped with spiced chicken, sautéed peppers, and a cool lime-yogurt 
 - Chopped cilantro or green onion (optional)
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Saucepan with lid for rice, large skillet, two cutting boards or a thoroughly washed board, knife, measuring spoons, small bowl, tongs, and food thermometer.
+
 
 ## Instructions
 1. Cook the rice according to the package directions. Keep covered while preparing the toppings.
@@ -34,6 +38,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Cut chicken strips to a similar thickness so they cook evenly.
 - For a milder bowl, use less chili powder and add extra lime.
 - Keep the sauce separate until serving if preparing bowls ahead.
+
+## Make-ahead, storage, and leftovers
+Refrigerate chicken, rice, vegetables, and sauce in separate sealed containers within 2 hours. Use cooked chicken and rice within 2–3 days. Reheat chicken and rice until steaming hot; add fresh sauce after reheating.
+
+## Easy variations
+Use brown rice if you allow for its longer cooking time. Replace chicken with drained black beans or cooked tofu for a meat-free bowl.
 
 ## Safety
 Use separate boards and utensils for raw chicken and vegetables. Cook chicken to 74°C (165°F).

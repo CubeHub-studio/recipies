@@ -4,6 +4,9 @@ A simple savoury omelette filled with wilted spinach and tangy feta. The filling
 
 **Total time:** 15 minutes
 
+**Prep time:** 5 min  
+**Cook time:** 10 min
+
 ## Ingredients
 - 2 large eggs
 - 1 tbsp milk or water
@@ -14,7 +17,8 @@ A simple savoury omelette filled with wilted spinach and tangy feta. The filling
 - Black pepper, to taste
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Small non-stick skillet, mixing bowl, fork or whisk, spatula, knife, cutting board, and measuring spoons.
+
 
 ## Instructions
 1. Rinse the spinach and shake off excess water. Crumble the feta and chop the green onion if using.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Keep the heat moderate; high heat can make eggs rubbery.
 - Feta is salty, so taste before adding extra salt.
 - For a fully cooked omelette, make sure no liquid egg remains in the centre.
+
+## Make-ahead, storage, and leftovers
+Omelettes are best eaten fresh. If necessary, refrigerate promptly in a sealed container and use within 1 day; reheat gently until steaming hot.
+
+## Easy variations
+Replace feta with grated cheddar, or add sliced mushrooms cooked with the spinach. If using frozen spinach, thaw and squeeze it dry first.
 
 ## Safety
 Cook eggs until set. The skillet and handle may be hot; use a dry oven mitt if needed.

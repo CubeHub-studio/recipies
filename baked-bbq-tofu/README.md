@@ -4,6 +4,9 @@ Crisp-edged tofu cubes coated in barbecue sauce. Pressing the tofu first removes
 
 **Total time:** 40 minutes
 
+**Prep time:** 15 min  
+**Cook time:** 25 min
+
 ## Ingredients
 - 1 block (about 400 g) extra-firm tofu
 - 1 tbsp cornstarch
@@ -14,7 +17,8 @@ Crisp-edged tofu cubes coated in barbecue sauce. Pressing the tofu first removes
 - Black pepper, to taste
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Clean kitchen towel or paper towels, plate or tofu press, cutting board, knife, mixing bowl, baking sheet, parchment paper, and spatula.
+
 
 ## Instructions
 1. Heat oven to 210°C (410°F). Line a baking sheet with parchment paper.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Extra-firm tofu holds its shape best for this recipe.
 - Add the barbecue sauce near the end so its sugars do not burn during the full baking time.
 - Serve in wraps, rice bowls, or alongside coleslaw.
+
+## Make-ahead, storage, and leftovers
+Refrigerate cooked tofu in a sealed container for up to 3 days. Reheat in an oven or air fryer until hot to bring back some crispness; the coating will soften in the microwave.
+
+## Easy variations
+Use teriyaki sauce or a mild tomato-based barbecue sauce instead. Add a pinch of chili powder for heat, or serve over rice with steamed vegetables.
 
 ## Safety
 Use oven mitts when moving the tray. Let the sticky sauce cool briefly before eating.

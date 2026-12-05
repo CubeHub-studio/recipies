@@ -4,6 +4,9 @@ A practical one-pot meal with seasoned chicken, rice, carrots, and peas. The ric
 
 **Total time:** 45 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 35 min
+
 ## Ingredients
 - 450 g boneless, skinless chicken thighs, cut into bite-size pieces
 - 1 tbsp olive oil
@@ -18,7 +21,8 @@ A practical one-pot meal with seasoned chicken, rice, carrots, and peas. The ric
 - Salt and black pepper
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Large lidded skillet or heavy saucepan, cutting board, knife, measuring cups and spoons, wooden spoon, clean plate for cooked chicken, and food thermometer.
+
 
 ## Instructions
 1. Pat the chicken dry with paper towel and season lightly with pepper, paprika, and thyme.
@@ -33,6 +37,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Use a pan with a tight-fitting lid so the rice cooks evenly.
 - If the rice is still firm and the pan is dry, add 2–3 tablespoons hot broth and cook covered for a few more minutes.
 - Rinsing rice removes loose surface starch and helps keep the grains separate.
+
+## Make-ahead, storage, and leftovers
+Cool and refrigerate leftovers promptly in shallow containers, within 2 hours. Use within 2–3 days. Reheat until steaming hot throughout; add a splash of broth if the rice has dried.
+
+## Easy variations
+Use boneless chicken breast instead of thighs, checking that it reaches 74°C (165°F). Replace peas with diced frozen green beans or corn.
 
 ## Safety
 Keep raw chicken and its utensils separate from ready-to-eat foods. Check chicken with a food thermometer; it must reach 74°C (165°F).

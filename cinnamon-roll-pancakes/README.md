@@ -4,6 +4,9 @@ Fluffy pancakes with a cinnamon-sugar swirl and a simple vanilla glaze. Prepare 
 
 **Total time:** 30 minutes
 
+**Prep time:** 15 min  
+**Cook time:** 15 min
+
 ## Ingredients
 - 1 1/2 cups all-purpose flour
 - 2 tbsp sugar
@@ -17,7 +20,8 @@ Fluffy pancakes with a cinnamon-sugar swirl and a simple vanilla glaze. Prepare 
 - For the glaze: 1/2 cup icing sugar, 1–2 tbsp milk, 1/4 tsp vanilla
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Two mixing bowls, whisk, measuring cups and spoons, small bowl, zip-top or piping bag, non-stick skillet, spatula, and small whisk for the glaze.
+
 
 ## Instructions
 1. Mix the softened butter, brown sugar, and cinnamon for the swirl. Spoon into a small zip-top bag or piping bag and set aside.
@@ -32,6 +36,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Keep the pan at medium-low; the sugar swirl can brown faster than the pancake.
 - Do not overmix the batter. Stirring too much can make pancakes tough.
 - If the cinnamon mixture is too firm to pipe, warm it briefly until soft but not hot.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftover pancakes in a sealed container for up to 2 days. Reheat gently in a skillet or microwave until hot. Store glaze separately and stir before using.
+
+## Easy variations
+Add finely diced apple to the batter, or replace the vanilla glaze with plain yogurt and fruit. Keep the cinnamon swirl thin so it cooks through.
 
 ## Safety
 Use care around the hot skillet and melted sugar. Turn the handle inward and use a spatula when flipping.

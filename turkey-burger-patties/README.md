@@ -4,6 +4,9 @@ Juicy turkey patties seasoned with onion, garlic, and herbs. A little breadcrumb
 
 **Total time:** 25 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 15 min
+
 ## Ingredients
 - 450 g ground turkey
 - 1/4 cup fine breadcrumbs
@@ -16,7 +19,8 @@ Juicy turkey patties seasoned with onion, garlic, and herbs. A little breadcrumb
 - 1 tbsp oil for the pan
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Mixing bowl, fork, measuring cups and spoons, grater, cutting board, knife, large skillet, thin spatula, and food thermometer.
+
 
 ## Instructions
 1. Place ground turkey in a mixing bowl. Add breadcrumbs, egg, grated onion, mustard, garlic powder, parsley, and pepper.
@@ -30,6 +34,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Wet your hands lightly before shaping to reduce sticking.
 - Do not press patties down while cooking; that squeezes out moisture.
 - Use a thermometer rather than relying on colour alone.
+
+## Make-ahead, storage, and leftovers
+Refrigerate cooked patties within 2 hours in a sealed container and use within 2–3 days. Reheat until steaming hot. Freeze cooked patties, separated by parchment, for up to 2 months.
+
+## Easy variations
+Use finely chopped green onion instead of grated onion, or add 1/2 tsp smoked paprika. Serve on buns or over salad; cook every patty to 74°C (165°F).
 
 ## Safety
 Raw ground turkey can spread bacteria easily. Wash hands, bowls, and surfaces after handling, and cook patties to 74°C (165°F).

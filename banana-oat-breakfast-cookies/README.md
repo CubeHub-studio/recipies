@@ -4,6 +4,9 @@ Soft, lightly sweet cookies made with ripe banana and oats. They work well as a 
 
 **Total time:** 25 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 15 min
+
 ## Ingredients
 - 2 ripe bananas
 - 1 1/2 cups rolled oats
@@ -14,7 +17,8 @@ Soft, lightly sweet cookies made with ripe banana and oats. They work well as a 
 - Small pinch of salt
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Mixing bowl, fork or potato masher, measuring cups and spoons, baking sheet, parchment paper, tablespoon or cookie scoop, and cooling rack.
+
 
 ## Instructions
 1. Heat the oven to 175°C (350°F). Line a baking sheet with parchment paper.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Use very ripe bananas with plenty of brown spots for the sweetest flavour.
 - If the mixture seems loose, add 1–2 tablespoons more oats and wait another few minutes.
 - Store in a sealed container in the refrigerator for up to 4 days, or freeze for longer storage.
+
+## Make-ahead, storage, and leftovers
+Cool completely before sealing. Refrigerate in an airtight container for up to 4 days, or freeze in a sealed container for up to 2 months. Thaw in the refrigerator or at room temperature.
+
+## Easy variations
+Add 1/4 cup chopped walnuts or sunflower seeds for crunch. Use certified gluten-free oats if gluten avoidance is required.
 
 ## Safety
 The baking sheet will be hot. Use oven mitts and let the cookies cool before eating.

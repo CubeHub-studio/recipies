@@ -4,6 +4,9 @@ Crisp-edged potatoes with peppers and onions make a filling breakfast side. Cutt
 
 **Total time:** 35 minutes
 
+**Prep time:** 10 min  
+**Cook time:** 25 min
+
 ## Ingredients
 - 500 g potatoes, scrubbed and cut into 1.5 cm cubes
 - 1 tbsp olive oil
@@ -15,7 +18,8 @@ Crisp-edged potatoes with peppers and onions make a filling breakfast side. Cutt
 - 2 tbsp chopped parsley (optional)
 
 ## Equipment
-Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cooking equipment described in the instructions.
+Saucepan, colander, large skillet, wooden spoon or spatula, knife, cutting board, and measuring spoons.
+
 
 ## Instructions
 1. Place the potato cubes in a saucepan, cover with cold water, and bring to a boil. Simmer for 5–6 minutes, just until the outside begins to soften. Drain well and let steam dry for a few minutes.
@@ -29,6 +33,12 @@ Mixing bowls, measuring cups and spoons, a knife and cutting board, and the cook
 - Drying the potatoes after draining helps them brown instead of steam.
 - If your skillet is small, cook in batches rather than crowding the pan.
 - Serve with eggs, toast, or plain yogurt on the side.
+
+## Make-ahead, storage, and leftovers
+Refrigerate leftovers in a sealed container for up to 3 days. Reheat in a lightly oiled skillet to restore some crispness, or microwave until hot.
+
+## Easy variations
+Use yellow or red bell pepper instead of red, or add cooked black beans near the end for a heartier hash.
 
 ## Safety
 Take care when draining boiling water; use a colander in the sink and keep hands away from the steam.
