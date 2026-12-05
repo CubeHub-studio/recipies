@@ -12,7 +12,8 @@
     header{margin-bottom:28px}h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 10px;letter-spacing:-.04em}
     .sub{color:var(--muted);margin:0}.toolbar{display:flex;gap:12px;margin:24px 0;flex-wrap:wrap}
     input,select{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--text);font:inherit;outline:none}
-    select{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--text);font:inherit;outline:none}\n    input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #a78bfa22}
+    select{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--text);font:inherit;outline:none}
+    input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #a78bfa22}
     button,.back{border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:var(--text);padding:10px 15px;font:inherit;cursor:pointer;text-decoration:none}
     button:hover,.back:hover,.recipe:hover{border-color:var(--accent)}
     #status{color:var(--muted);font-size:.92rem;margin:12px 2px}
@@ -40,7 +41,8 @@
     </header>
     <section id="index">
       <div class="toolbar">
-        <input id="search" type="search" placeholder="Search recipes…" aria-label="Search recipes">\n        <select id="categoryFilter" aria-label="Filter by category"><option value="">All categories</option><option value="breakfast">Breakfast</option><option value="main">Main courses</option><option value="pasta">Pasta</option><option value="soup">Soups</option><option value="salad">Salads</option><option value="side">Side dishes</option><option value="snack">Snacks</option><option value="dessert">Desserts</option><option value="drink">Drinks</option></select>
+        <input id="search" type="search" placeholder="Search recipes…" aria-label="Search recipes">
+        <select id="categoryFilter" aria-label="Filter by category"><option value="">All categories</option><option value="breakfast">Breakfast</option><option value="main">Main courses</option><option value="pasta">Pasta</option><option value="soup">Soups</option><option value="salad">Salads</option><option value="side">Side dishes</option><option value="snack">Snacks</option><option value="dessert">Desserts</option><option value="drink">Drinks</option></select>
         <button id="refresh" type="button">Refresh</button>
       </div>
       <p id="status" role="status">Loading folders…</p>
@@ -63,7 +65,9 @@
     const RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
     const grid = document.querySelector("#grid");
     const status = document.querySelector("#status");
-    const search = document.querySelector("#search");\n    const categoryFilter = document.querySelector("#categoryFilter");\n    const VALID_CATEGORIES = new Set(["breakfast","main","pasta","soup","salad","side","snack","dessert","drink"]);
+    const search = document.querySelector("#search");
+    const categoryFilter = document.querySelector("#categoryFilter");
+    const VALID_CATEGORIES = new Set(["breakfast","main","pasta","soup","salad","side","snack","dessert","drink"]);
     const indexView = document.querySelector("#index");
     const reader = document.querySelector("#reader");
     const content = document.querySelector("#content");
@@ -110,7 +114,8 @@
             if (!metadata || typeof metadata.name !== "string" || !metadata.name.trim()) {
               return {error:path + " has no valid name field"};
             }
-            if (typeof metadata.category !== "string" || !VALID_CATEGORIES.has(metadata.category)) return {error:path + " has no valid category field"};\n            return {entry:{name:metadata.name.trim(),category:metadata.category,dir,metadata}};
+            if (typeof metadata.category !== "string" || !VALID_CATEGORIES.has(metadata.category)) return {error:path + " has no valid category field"};
+            return {entry:{name:metadata.name.trim(),category:metadata.category,dir,metadata}};
           } catch (error) {
             return {error:path + ": " + error.message};
           }
@@ -131,7 +136,8 @@
     }
     function renderList() {
       const query = search.value.trim().toLowerCase();
-      const selectedCategory = categoryFilter.value;\n      const matches = entries.filter(entry => (!selectedCategory || entry.category === selectedCategory) && (entry.name.toLowerCase().includes(query) || entry.dir.toLowerCase().includes(query)));
+      const selectedCategory = categoryFilter.value;
+      const matches = entries.filter(entry => (!selectedCategory || entry.category === selectedCategory) && (entry.name.toLowerCase().includes(query) || entry.dir.toLowerCase().includes(query)));
       grid.replaceChildren();
       if (!matches.length) {
         grid.innerHTML = '<div class="empty">No matching entries.</div>';
@@ -147,7 +153,10 @@
         title.textContent = entry.name;
         const path = document.createElement("small");
         path.textContent = entry.dir;
-        const category = document.createElement("small");\n        category.textContent = entry.category;\n        category.style.color = "var(--accent)";\n        button.append(title,category,path);
+        const category = document.createElement("small");
+        category.textContent = entry.category;
+        category.style.color = "var(--accent)";
+        button.append(title,category,path);
         button.addEventListener("click",()=>openEntry(entry));
         const actions = document.createElement("div");
         actions.className = "recipe-actions";
@@ -259,7 +268,8 @@
     document.querySelector("#back").addEventListener("click",event=>{event.preventDefault();goBack();});
     document.querySelector("#refresh").addEventListener("click",loadIndex);
     document.querySelector("#shareCurrent").addEventListener("click",()=>{if(currentEntry) shareRecipe(currentEntry);});
-    search.addEventListener("input",renderList);\n    categoryFilter.addEventListener("change",renderList);
+    search.addEventListener("input",renderList);
+    categoryFilter.addEventListener("change",renderList);
     window.addEventListener("popstate",()=>{
       const slug = new URL(window.location.href).searchParams.get("recipe");
       const match = entries.find(entry=>entry.dir===slug);

@@ -25,11 +25,14 @@ The file must contain valid JSON and two required string properties: `name` and 
 
 ```json
 {
-  "name": "Blueberry Pancakes",\n  "category": "breakfast"
+  "name": "Blueberry Pancakes",
+  "category": "breakfast"
 }
 ```
 
-The index uses `name` as the displayed title and `category` for category labels and filtering. Recipes with missing or unsupported categories are skipped.\n\nSupported lowercase categories: `breakfast`, `main`, `pasta`, `soup`, `salad`, `side`, `snack`, `dessert`, and `drink`.
+The index uses `name` as the displayed title and `category` for category labels and filtering. Recipes with missing or unsupported categories are skipped.
+
+Supported lowercase categories: `breakfast`, `main`, `pasta`, `soup`, `salad`, `side`, `snack`, `dessert`, and `drink`.
 
 ### 2. Create `README.md`
 
