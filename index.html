@@ -156,7 +156,7 @@
         const category = document.createElement("small");
         category.textContent = entry.category;
         category.style.color = "var(--accent)";
-        button.append(title,category,path);
+        button.append(title,path);
         button.addEventListener("click",()=>openEntry(entry));
         const actions = document.createElement("div");
         actions.className = "recipe-actions";
