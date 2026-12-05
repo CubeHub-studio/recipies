@@ -271,15 +271,15 @@
     search.addEventListener("input",renderList);
     categoryFilter.addEventListener("change",renderList);
     window.addEventListener("popstate",()=>{
-      const slug = new URL(window.location.href).searchParams.get("recipe");
-      const match = entries.find(entry=>entry.dir===slug);
+      const recipeId = new URL(window.location.href).searchParams.get("recipe");
+      const match = entries.find(entry=>entry.id===recipeId);
       if (match) openEntry(match); else goBack();
     });
     async function start() {
       await loadIndex();
-      const slug = new URL(window.location.href).searchParams.get("recipe");
-      if (slug) {
-        const match = entries.find(entry=>entry.dir===slug);
+      const recipeId = new URL(window.location.href).searchParams.get("recipe");
+      if (recipeId) {
+        const match = entries.find(entry=>entry.id===recipeId);
         if (match) await openEntry(match);
         else status.textContent = "That shared recipe could not be found. Select a recipe from the list.";
       }
